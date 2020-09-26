@@ -15,6 +15,9 @@ Returns player's league identifier.\
 ### %alonsoleagues_league_display%
 Returns player's league displayname. (Includes color)\
 **Example:** &fSilver II
+### %alonsoleagues_league_tag%
+Returns player's league tag. (Includes color)\
+**Example:** &fS-II
 ### %alonsoleagues_points%
 Returns player's points.\
 **Example:** 1300
