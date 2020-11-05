@@ -84,3 +84,6 @@ Returns points required in current league formatted.\
 ### %alonsoleagues_league_color%
 Returns league color defined in leagues.yml file.\
 **Example:** §4 -> This is dark red, ready to use in any message.
+### %alonsoleagues_next_league_color% (🔰 Added in 0.4-BETA)
+Returns league color defined in leagues.yml file for the next league.\
+**Example:** §4 -> This is dark red, ready to use in any message.
