@@ -18,6 +18,18 @@ Returns player's league displayname. (Includes color)\
 ### %alonsoleagues_league_tag%
 Returns player's league tag. (Includes color)\
 **Example:** &fS-II
+### %alonsoleagues_next_league% (🔰 Added in 0.4-BETA)
+Returns player's league or "&c&lMAX" if last league (Configurable).\
+**Example:** Silver I
+### %alonsoleagues_next_league_identifier% (🔰 Added in 0.4-BETA)
+Returns player's next league identifier or "&c&lMAX" if last league (Configurable).\
+**Example:** silver-1
+### %alonsoleagues_next_league_display% (🔰 Added in 0.4-BETA)
+Returns player's next league displayname or "&c&lMAX" if last league (Configurable). (Includes color)\
+**Example:** &fSilver I
+### %alonsoleagues_next_league_tag% (🔰 Added in 0.4-BETA)
+Returns player's next league tag or "&c&lMAX" if last league (Configurable). (Includes color)\
+**Example:** &fS-I
 ### %alonsoleagues_points%
 Returns player's points.\
 **Example:** 1300
